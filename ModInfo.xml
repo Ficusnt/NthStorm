@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<xml>
+    <Name value="BloodmoonStorm" />
+    <DisplayName value="Bloodmoon Storm" />
+    <Version value="2.0.0" />
+    <Description value="Triggers a biome storm on every Nth bloodmoon. Configurable via StormEveryNBloodmoons constant." />
+    <Author value="Ficus" />
+    <Website value="" />
+</xml>

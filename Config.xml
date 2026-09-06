@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<BloodmoonStorm>
+    <!-- Trigger a storm every Nth bloodmoon -->
+    <StormEveryNBloodmoons value="5" />
+
+    <!-- Minutes to extend storm before dusk and after dawn -->
+    <PaddingMinutes value="10" />
+
+    <!-- Gamestage multiplier during storm bloodmoon (1.2 = +20%) -->
+    <GameStageMultiplier value="1.2" />
+</BloodmoonStorm>
